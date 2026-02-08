@@ -1,0 +1,26 @@
+lzc-sdk-version: "0.1"
+name: 秒达工具箱
+package: xyz.mxue.mdgjx
+version: 0.0.1
+description: 秒达工具箱 -- 免费安全的一键式呼出工具箱
+homepage: https://github.com/work7z/MDGJX
+author: work7z
+application:
+  subdomain: mdgjx
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  public_path:
+    - /
+  routes:
+    - /=http://miaoda.xyz.mxue.mdgjx.lzcapp:39899/
+services:
+  miaoda:
+    image: registry.lazycat.cloud/mxuexxmy/codegentoolbox/laftools-linux-x64:0dd7c3447454d34a
+    environment:
+      - LAFREGION=CN
+      - APPLANG=zh_CN
+    binds:
+      - /lzcapp/var/data:/root/.miaoda

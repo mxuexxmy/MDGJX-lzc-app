@@ -1,0 +1,35 @@
+{
+  "name": "秒达工具箱",
+  "package": "xyz.mxue.mdgjx",
+  "description": "秒达工具箱 -- 免费安全的一键式呼出工具箱",
+  "homepage": "https://github.com/work7z/MDGJX",
+  "author": "work7z",
+  "app_features": [
+    "public_path"
+  ],
+  "subdomain": "mdgjx",
+  "version": "0.0.1",
+  "public_paths": [
+    "/"
+  ],
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "miaoda_39899_39899": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_codegentoolbox_laftools-linux-x64_latest": {
+    "originalImage": "codegentoolbox/laftools-linux-x64:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/codegentoolbox/laftools-linux-x64:0dd7c3447454d34a",
+    "timestamp": "2025-04-07T13:25:37.218Z"
+  },
+  "miaoda_volume_/root/.miaoda_action": "emptyDir",
+  "miaoda_volume_/root/.miaoda_location": "app_data"
+}

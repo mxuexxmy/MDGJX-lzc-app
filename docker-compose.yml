@@ -1,0 +1,11 @@
+services:
+  miaoda:
+    image: codegentoolbox/laftools-linux-x64:latest
+    container_name: my-miaoda
+    environment:
+      - LAFREGION=CN
+      - APPLANG=zh_CN
+    ports:
+      - "39899:39899"
+    volumes:
+      - ./miaoda:/root/.miaoda
